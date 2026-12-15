@@ -1,0 +1,1 @@
+/Users/qianjian/wgc/06-workspace/06-demo/demo-261127/scripts/link-claude-skills.sh
